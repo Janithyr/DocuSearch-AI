@@ -44,7 +44,7 @@ Streamlit Cloud
 2) Add secrets in the app settings:
 
 	GROQ_API_KEY = "your_key_here"
-	GROQ_MODEL = "llama3-8b-8192"
+	GROQ_MODEL = "openai/gpt-oss-20b"
 
 Notes:
 - runtime.txt pins Python 3.11 for wheel compatibility.
